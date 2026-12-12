@@ -1,4 +1,4 @@
-const CACHE_NAME = "dormitory-menu-43ea4bd3cd63";
+const CACHE_NAME = "dormitory-menu-01fb5bd3aae2";
 const APP_SHELL = ["./", "./index.html", "./menu/", "./menu/index.html", "./calendar.html", "./offline.html", "./manifest.webmanifest", "./icons/icon.svg", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
 
 self.addEventListener("install", (event) => {
