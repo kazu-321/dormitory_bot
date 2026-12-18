@@ -11214,6 +11214,249 @@
       "menu_summary": "フライ",
       "image_path": "/home/kazu/ダウンロード/12.14.pdf",
       "extracted_at": "2026-12-12T12:51:46+09:00"
+    },
+    {
+      "date": "2026-12-21",
+      "meal": "breakfast",
+      "menu": {
+        "kind": "list",
+        "items": [
+          "五目野菜の肉団子",
+          "コーンポテト",
+          "シリアル",
+          "漬物・海苔・納豆",
+          "汁物・牛乳"
+        ]
+      },
+      "menu_summary": "肉団子",
+      "image_path": "/home/kazu/ダウンロード/12.21.pdf",
+      "extracted_at": "2026-12-18T12:26:50+09:00"
+    },
+    {
+      "date": "2026-12-21",
+      "meal": "lunch",
+      "menu": {
+        "kind": "list",
+        "items": [
+          "【苫小牧】カレーラーメン",
+          "おくらのわさび醤油",
+          "プチシュー",
+          "ご飯",
+          "汁物",
+          "牛乳"
+        ]
+      },
+      "menu_summary": "ラーメン",
+      "image_path": "/home/kazu/ダウンロード/12.21.pdf",
+      "extracted_at": "2026-12-18T12:26:50+09:00"
+    },
+    {
+      "date": "2026-12-21",
+      "meal": "dinner",
+      "menu": {
+        "kind": "dinner",
+        "a": "白身魚のフリット レモンおろし醤油",
+        "b": "おでん",
+        "common": [
+          "茄子のゆず醤油",
+          "ジョア",
+          "ご飯",
+          "汁物"
+        ]
+      },
+      "menu_summary": "フリット レモンおろし醤油 / おでん",
+      "image_path": "/home/kazu/ダウンロード/12.21.pdf",
+      "extracted_at": "2026-12-18T12:26:50+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "meal": "breakfast",
+      "menu": {
+        "kind": "list",
+        "items": [
+          "豚の味噌コーンバター",
+          "小松菜とえのきのみぞれ和え",
+          "シリアル",
+          "漬物・海苔・納豆",
+          "汁物・牛乳"
+        ]
+      },
+      "menu_summary": "味噌コーンバター",
+      "image_path": "/home/kazu/ダウンロード/12.21.pdf",
+      "extracted_at": "2026-12-18T12:26:50+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "meal": "lunch",
+      "menu": {
+        "kind": "list",
+        "items": [
+          "豚丼",
+          "竹輪とキャベツの味噌マヨ和え",
+          "青りんごゼリー",
+          "ご飯",
+          "汁物",
+          "牛乳"
+        ]
+      },
+      "menu_summary": "豚丼",
+      "image_path": "/home/kazu/ダウンロード/12.21.pdf",
+      "extracted_at": "2026-12-18T12:26:50+09:00"
+    },
+    {
+      "date": "2026-12-22",
+      "meal": "dinner",
+      "menu": {
+        "kind": "dinner",
+        "a": "春巻と肉団子の甘酢あん",
+        "b": "豚と筍の玉子炒め",
+        "common": [
+          "厚揚げと人参の中華炒め煮",
+          "ご飯",
+          "汁物"
+        ]
+      },
+      "menu_summary": "肉団子 / 玉子炒め",
+      "image_path": "/home/kazu/ダウンロード/12.21.pdf",
+      "extracted_at": "2026-12-18T12:26:50+09:00"
+    },
+    {
+      "date": "2026-12-23",
+      "meal": "breakfast",
+      "menu": {
+        "kind": "list",
+        "items": [
+          "ミートオムレツ",
+          "ハムとブロッコリーのマヨソース",
+          "シリアル",
+          "漬物・海苔・納豆",
+          "汁物・牛乳"
+        ]
+      },
+      "menu_summary": "オムレツ",
+      "image_path": "/home/kazu/ダウンロード/12.21.pdf",
+      "extracted_at": "2026-12-18T12:26:50+09:00"
+    },
+    {
+      "date": "2026-12-23",
+      "meal": "lunch",
+      "menu": {
+        "kind": "list",
+        "items": [
+          "けんちん仕立ての南瓜ほうとう",
+          "ワカメと玉葱の中華和え",
+          "ピーチ寒天ゼリー",
+          "ご飯",
+          "汁物",
+          "牛乳"
+        ]
+      },
+      "menu_summary": "南瓜ほうとう",
+      "image_path": "/home/kazu/ダウンロード/12.21.pdf",
+      "extracted_at": "2026-12-18T12:26:50+09:00"
+    },
+    {
+      "date": "2026-12-23",
+      "meal": "dinner",
+      "menu": {
+        "kind": "dinner",
+        "a": "鶏もも肉の竜田揚げ",
+        "b": "水餃子の五目あん",
+        "common": [
+          "トマトビーンズ",
+          "ヤクルト",
+          "ご飯",
+          "汁物"
+        ]
+      },
+      "menu_summary": "竜田揚げ / 餃子",
+      "image_path": "/home/kazu/ダウンロード/12.21.pdf",
+      "extracted_at": "2026-12-18T12:26:50+09:00"
+    },
+    {
+      "date": "2026-12-24",
+      "meal": "breakfast",
+      "menu": {
+        "kind": "list",
+        "items": [
+          "厚揚げと野菜の生姜煮",
+          "白菜とツナのサラダ",
+          "シリアル",
+          "漬物・海苔・納豆",
+          "汁物・牛乳"
+        ]
+      },
+      "menu_summary": "生姜煮",
+      "image_path": "/home/kazu/ダウンロード/12.21.pdf",
+      "extracted_at": "2026-12-18T12:26:50+09:00"
+    },
+    {
+      "date": "2026-12-24",
+      "meal": "lunch",
+      "menu": {
+        "kind": "list",
+        "items": [
+          "鶏肉と野菜の卵炒め",
+          "蒸し鶏とキャベツの辛子醤油",
+          "ヨーグルト イチゴソース",
+          "ご飯・汁物",
+          "牛乳"
+        ]
+      },
+      "menu_summary": "卵炒め",
+      "image_path": "/home/kazu/ダウンロード/12.21.pdf",
+      "extracted_at": "2026-12-18T12:26:50+09:00"
+    },
+    {
+      "date": "2026-12-24",
+      "meal": "dinner",
+      "menu": {
+        "kind": "dinner",
+        "a": "クリスマスプレート",
+        "b": "",
+        "common": [
+          "ペンネと三色ピーマンのペペロンチーノ",
+          "ご飯",
+          "汁物"
+        ]
+      },
+      "menu_summary": "クリスマスプレート",
+      "image_path": "/home/kazu/ダウンロード/12.21.pdf",
+      "extracted_at": "2026-12-18T12:26:50+09:00"
+    },
+    {
+      "date": "2026-12-25",
+      "meal": "breakfast",
+      "menu": {
+        "kind": "list",
+        "items": [
+          "ホウレン草のスクランブルエッグ",
+          "スイートエンドウのおかか和え",
+          "シリアル",
+          "漬物・海苔・納豆",
+          "汁物・牛乳"
+        ]
+      },
+      "menu_summary": "スクランブルエッグ",
+      "image_path": "/home/kazu/ダウンロード/12.21.pdf",
+      "extracted_at": "2026-12-18T12:26:50+09:00"
+    },
+    {
+      "date": "2026-12-25",
+      "meal": "lunch",
+      "menu": {
+        "kind": "list",
+        "items": [
+          "キーマカレー",
+          "ミックスサラダ",
+          "フルーツ白玉",
+          "ご飯・汁物",
+          "牛乳"
+        ]
+      },
+      "menu_summary": "カレー",
+      "image_path": "/home/kazu/ダウンロード/12.21.pdf",
+      "extracted_at": "2026-12-18T12:26:50+09:00"
     }
   ],
   "version": 2
